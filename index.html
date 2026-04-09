@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daniel Mwaka · voice for change</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Google Fonts for better typography -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- STICKY NAVIGATION + PROGRESS BAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#show">The Show</a></li>
+        <li><a href="#speaking">Speaking</a></li>
+        <li><a href="#initiatives">Initiatives</a></li>
+        <li><a href="#media">Media</a></li>
+        <li><a href="#blog">Insights</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="menu-toggle" id="menuToggle">
+        <span></span><span></span><span></span>
+      </div>
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+  </nav>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+    <canvas id="particle-canvas"></canvas>
+    <div class="floating-shape"></div>
+    <div class="floating-shape-2"></div>
+    <div class="hero-content">
+        <div class="hero-text">
+            <h1><span>Daniel</span> <span>Mwaka</span></h1>
+            <div class="hero-titles">Ecologist · Advocate · Host</div>
+            <div>
+                <a href="#show" class="btn btn-primary">Watch The Show</a>
+                <a href="#initiatives" class="btn btn-outline">View Initiatives</a>
+                <a href="#contact" class="btn btn-outline">Book for Speaking</a>
+            </div>
+        </div>
+    </div>
+    <div class="scroll-hint">⬇ scroll</div>
+</section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="container section">
+    <h2 class="section-title reveal">About Daniel</h2>
+    <div class="glass-panel reveal">
+      <p class="lead-text">Passionate ecologist & human rights advocate shaping Southeastern Africa's future.</p>
+      <p>Daniel Mwakameka is a conservationist, youth leader, and media host. He founded AFES and has led numerous initiatives at the intersection of environment, human rights, and community development. Experienced CEO with a legal background, radio host, and motivational speaker.</p>
+      <div class="expertise-tags">
+        <span class="tag">Media</span>
+        <span class="tag">Youth Leadership</span>
+        <span class="tag">Human Rights</span>
+        <span class="tag">Environmental Advocacy</span>
+      </div>
+    </div>
+
+    <!-- Interactive timeline -->
+    <div class="timeline reveal">
+      <div class="timeline-item"><span class="timeline-year">2007</span> founded AFES</div>
+      <div class="timeline-item"><span class="timeline-year">2018</span> launched "The Daniel Mwaka Show"</div>
+      <div class="timeline-item"><span class="timeline-year">2021</span> appointed youth envoy for human rights</div>
+      <div class="timeline-item"><span class="timeline-year">2024</span> keynote at global climate summit</div>
+      <div class="timeline-item"><span class="timeline-year">2025</span> reached 15 countries with advocacy</div>
+    </div>
+  </section>
+
+  <!-- THE DANIEL MWAKA SHOW -->
+  <section id="show" class="container section">
+    <h2 class="section-title reveal">The Daniel Mwaka Show</h2>
+    <div class="glass-panel reveal">
+      <div class="video-placeholder">
+    </div>
+      <!-- REPLACE THESE: Add your YouTube episode links and thumbnails -->
+       <div class="episode-card" onclick="window.open('https://youtu.be/x4EJhc9ZLcA?si=bzevK-Z6IWPQ9xKx', '_blank')">
+        <div class="card-img">
+          <img src="Interview with talib juma.png"Youth & Climate" onerror="this.src='https://youtu.be/YBlPW89wVRc?si=hnDiBkRY0EcDsh9x'">
+          <div class="play-overlay">▶</div>
+        </div>
+        <div class="card-content">
+          <h3>Business Interview</h3>
+          <p>with Talib Juma. · 45 min</p>
+        </div>
+      </div>
+      <div class="episode-card" onclick="window.open('https://youtu.be/x4EJhc9ZLcA?si=bzevK-Z6IWPQ9xKx', '_blank')">
+        <div class="card-img">
+          <img src="Role of youth.png"Human Rights Now" onerror="this.src='https://youtu.be/x4EJhc9ZLcA?si=bzevK-Z6IWPQ9xKx'">
+          <div class="play-overlay">▶</div>
+        </div>
+        <div class="card-content">
+          <h3>Role of youth</h3>
+          <p>special panel · 52 min</p>
+        </div>
+      </div>
+      <div class="episode-card" onclick="window.open('https://youtu.be/W3ZN9TG6hzw?si=Xtt0zUv3UXkskXeh', '_blank')">
+        <div class="card-img">
+          <img src="youth.png"Eco-innovation" onerror="this.src='https://youtu.be/W3ZN9TG6hzw?si=Xtt0zUv3UXkskXeh'">
+          <div class="play-overlay">▶</div>
+        </div>
+        <div class="card-content">
+          <h3>Youth & Leadership</h3>
+          <p>Youth & Leadership in the IGAD region · 38 min</p>
+        </div>
+      </div>
+      <div class="episode-card" onclick="window.open('https://youtu.be/ix0ykQdLlaI?si=YHokzYxMfgQozbzS', '_blank')">
+        <div class="card-img">
+          <img src="Nathaniel Oyet.png"Future Leaders" onerror="this.src='https://youtu.be/ix0ykQdLlaI?si=YHokzYxMfgQozbzS'">
+          <div class="play-overlay">▶</div>
+        </div>
+        <div class="card-content">
+          <h3>Full Interview</h3>
+          <p>Hon. Nathaniel Oyet · 41 min</p>
+        </div>
+      </div>
+    </div>
+    <div class="text-center" style="margin-top:2rem;">
+      <a href="http://www.youtube.com/@danielsliveshow3065" target="_blank" class="btn btn-primary">Watch More Episodes</a>
+    </div>
+  </section>
+
+  <!-- SPEAKING & MEDIA -->
+  <section id="speaking" class="container section">
+    <h2 class="section-title reveal">Speaking & Media</h2>
+    <div class="counters-grid">
+      <div class="counter-item reveal"><div class="counter-number" data-count="84">0</div><div>Talks Delivered</div></div>
+      <div class="counter-item reveal"><div class="counter-number" data-count="15">0</div><div>Countries Reached</div></div>
+      <div class="counter-item reveal"><div class="counter-number" data-count="12000">0</div><div>Youth Impacted</div></div>
+    </div>
+    <div class="episode-grid" style="margin-top:3rem;">
+      <!-- REPLACE THESE: Add links to media appearances -->
+      <div class="episode-card" onclick="window.open('https://youtube.com/watch?v=un-climate', '_blank')">
+        <div class="card-img">
+          <img src="seven.jpg"UN Climate Summit" onerror="this.src='https://via.placeholder.com/300x200/1A3A3A/B85C38?text=UN+Climate+Summit'">
+        </div>
+        <div class="card-content"><h3>Summit</h3></div>
+      </div>
+      <div class="episode-card" onclick="window.open('https://youtube.com/watch?v=bbc-interview', '_blank')">
+        <div class="card-img">
+          <img src="Two.jpg"  BBC Interview" onerror="this.src='https://via.placeholder.com/300x200/1A3A3A/B85C38?text=BBC+Interview'">
+        <div class="card-content"><h3>ILA leadership</h3><p>interview</p></div>
+      </div>
+      <div class="episode-card" onclick="window.open('https://youtube.com/watch?v=youth-podcast', '_blank')">
+        <div class="card-img">
+          <img src="nine.jpg"Youth Leadership Podcast" onerror="this.src='https://via.placeholder.com/300x200/1A3A3A/B85C38?text=Youth+Podcast'">
+        </div>
+        <div class="card-content"><h3>ILA Annual Alumni Conference </h3></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INITIATIVES -->
+  <section id="initiatives" class="container section">
+    <h2 class="section-title reveal">Initiatives</h2>
+    <div class="initiative-grid">
+      <div class="episode-card">
+        <div class="card-img">
+          <img src="YEO 4.jpg"Youth empowerment" onerror="this.src='https://via.placeholder.com/300x200/1A3A3A/B85C38?text=Youth+Empowerment'">
+        </div>
+        <div class="card-content">
+          <h3>Youth empowerment</h3>
+          <p>mentoring 200+ young leaders</p>
+          <a href="#" class="learn-more">learn more →</a>
+        </div>
+      </div>
+      <div class="episode-card">
+        <div class="card-img">
+          <img src="Three.jpg"Human rights" onerror="this.src='https://via.placeholder.com/300x200/1A3A3A/B85C38?text=Human+Rights'">
+        </div>
+        <div class="card-content">
+          <h3>Human rights</h3>
+          <p>legal aid & advocacy</p>
+          <a href="#" class="learn-more">learn more →</a>
+        </div>
+      </div>
+      <div class="episode-card">
+        <div class="card-img">
+          <img src="daniel..jpg"Environmental work" onerror="this.src='https://via.placeholder.com/300x200/1A3A3A/B85C38?text=Environmental+Work'">
+        </div>
+        <div class="card-content">
+          <h3>Environmental work</h3>
+          <p>AFES</p>
+          <a href="#" class="learn-more">learn more →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- IMPACT SECTION -->
+  <section id="impact" class="container section">
+    <h2 class="section-title reveal">Impact in numbers</h2>
+    <div class="counters-grid">
+      <div class="counter-item"><div class="counter-number" data-count="3400">0</div><div>Youth Mentored</div></div>
+      <div class="counter-item"><div class="counter-number" data-count="27">0</div><div>Communities</div></div>
+      <div class="counter-item"><div class="counter-number" data-count="84">0</div><div>Public Talks</div></div>
+      <div class="counter-item"><div class="counter-number" data-count="120">0</div><div>Episodes</div></div>
+    </div>
+    <div class="rings-container">
+      <div class="ring-stat">84%</div>
+      <div class="ring-stat">15+</div>
+    </div>
+  </section>
+
+  <!-- MEDIA GALLERY -->
+  <section id="media" class="container section">
+    <h2 class="section-title reveal">Media gallery</h2>
+    <div class="masonry-gallery" id="gallery">
+      <!-- REPLACE THESE: Add your gallery images -->
+      <div class="gallery-item" onclick="openLightbox('images/conference-2024.jpg')">
+        <img src="YEO 1.jpg"conference 2024" onerror="this.src='https://via.placeholder.com/400x300/1A3A3A/B85C38?text=Conference+2024'">
+      </div>
+      <div class="gallery-item" onclick="openLightbox('images/bbc-interview-large.jpg')">
+        <img src="YEO 2.jpg"BBC interview" onerror="this.src='https://via.placeholder.com/400x500/1A3A3A/B85C38?text=BBC+Interview'">
+      </div>
+      <div class="gallery-item" onclick="openLightbox('images/community-planting.jpg')">
+        <img src="Show One.jpg" alt="community planting" onerror="this.src='https://via.placeholder.com/400x400/1A3A3A/B85C38?text=Community+Planting'">
+      </div>
+      <div class="gallery-item" onclick="openLightbox('images/youth-summit.jpg')">
+        <img src="eight.jpg" alt="youth summit" onerror="this.src='https://via.placeholder.com/400x300/1A3A3A/B85C38?text=Youth+Summit'">
+      </div>
+      <div class="gallery-item" onclick="openLightbox('images/award-ceremony.jpg')">
+        <img src="YEO 3.jpg" alt="human rights award" onerror="this.src='https://via.placeholder.com/400x350/1A3A3A/B85C38?text=Award+Ceremony'">
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG SECTION -->
+  <section id="blog" class="container section">
+    <h2 class="section-title reveal">Insights</h2>
+    <div class="blog-grid">
+      <div class="episode-card" onclick="window.open('blog-post-1.html', '_blank')">
+        <div class="card-img">
+          <img src="youth two.jpg" alt="Youth leadership" onerror="this.src='https://via.placeholder.com/300x200/1A3A3A/B85C38?text=Youth+Leadership'">
+        </div>
+        <div class="card-content"><h3>Youth leadership in Africa</h3><p>Dec 2024</p></div>
+      </div>
+      <div class="episode-card" onclick="window.open('blog-post-2.html', '_blank')">
+        <div class="card-img">
+          <img src="magwi.jpg" alt="Human rights & climate" onerror="this.src='https://via.placeholder.com/300x200/1A3A3A/B85C38?text=Human+Rights+Climate'">
+        </div>
+        <div class="card-content"><h3>environment & climate</h3><p>Nov 2024</p></div>
+      </div>
+      <div class="episode-card" onclick="window.open('blog-post-3.html', '_blank')">
+        <div class="card-img">
+          <img src="young people.jpg" alt="Media influence" onerror="this.src='https://via.placeholder.com/300x200/1A3A3A/B85C38?text=Media+Influence'">
+        </div>
+        <div class="card-content"><h3>Media influence on society</h3><p>Oct 2024</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="container section">
+    <h2 class="section-title reveal">Collaborate</h2>
+    <div class="glass-panel contact-panel">
+      <form id="contactForm">
+        <div class="form-group"><input type="text" placeholder="Your name" id="name" required /></div>
+        <div class="form-group"><input type="email" placeholder="Email" id="email" required /></div>
+        <div class="form-group"><textarea rows="4" placeholder="Speaking request / collaboration" id="message" required></textarea></div>
+        <button class="btn-submit" type="button" onclick="submitForm()">Send message</button>
+      </form>
+      <div class="social-links">
+        <a href="https://twitter.com/danielmwaka" target="_blank">Twitter</a>
+        <a href="https://linkedin.com/in/danielmwakameka" target="_blank">LinkedIn</a>
+        <!-- REPLACE THIS: Add your YouTube channel link -->
+        <a href="http://www.youtube.com/@danielsliveshow3065" target="_blank">YouTube</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-grid">
+      <div>© 2026 Daniel Mwaka</div> <p>BUILT BY YAK TECHNOLOGIES</p>
+      <div class="quick-links">
+        <a href="#home">Home</a> | <a href="#about">About</a> | <a href="#contact">Contact</a>
+      </div>
+      <div class="newsletter">
+        <input type="email" placeholder="Newsletter" />
+        <button class="newsletter-btn">✉️</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <span class="lightbox-close" id="closeLightbox">&times;</span>
+    <img src="" alt="" class="lightbox-content" id="lightboxImg">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
